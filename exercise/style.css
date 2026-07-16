@@ -1,0 +1,31 @@
+:root{
+    --bg-color:#ffffe6;
+    --brand-color:#e0a800;
+    --text-dark:#333333;
+    --text-light:#666666;
+    --spacing-unit:20px;
+}
+
+body{
+    font-family: sans-serif;
+    width: 259px;
+    padding: var(--spacing-unit);
+    margin: 80px auto;
+}
+
+.school{
+    color: var(--text-light);
+    padding: var(--spacing-unit);
+    border: 1px solid var(--brand-color);
+    background-color: var(--bg-color);
+}
+
+.school-demo{
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+button{
+    color:white;
+    background-color: var(--brand-color);
+    border: none;
+}

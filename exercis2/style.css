@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(245, 245, 245);
+}
+
+.artcle{
+width: 30em;
+margin: 60px auto;
+font-family: 'Segoe UI', sans-serif;
+}
+
+.categoty{
+    color: hsl(210, 80%, 45%);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+.headline{
+    color: hsl(20, 20, 20);
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.meta{
+    color: hsl(0, 0%, 55%);
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.example{
+    color: rgb(60, 60, 60);
+}

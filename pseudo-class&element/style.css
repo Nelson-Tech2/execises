@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    padding: 24px;
+    line-height: 1.6;
+}
+
+.btn{
+    background-color: #2a9d8f;
+    color: white;
+    border: none;
+    padding: 10px 200px;
+    display: block;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 12px;
+}
+
+.btn:hover{
+    background-color: #21867a;
+    border-radius: 300px;
+}
+
+.input-demo{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 24px;
+    display: block;
+}
+
+.input-demo:focus{
+    outline: none;
+    border-color: #2a9d8f;
+    box-shadow: 0 0 3px rgb(42, 157, 143, 0.2);
+}
+
+.nav-demo{
+    display: flex;
+    color: #ccc;
+   gap: 14px;
+}
+
+.nav-links{
+    text-decoration: none;
+    color: #444;
+}
